@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAULO MIGUEL TUBO - PERSONAL FILE</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        hr {
+            border: 1px solid #f4b942;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="profile">
+        <h1 style="text-align: center;">PAULO MIGUEL TUBO</h1>
+
+        <nav>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#facts">Quick Facts</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <P class="degree"><b>BS COMPUTER SCIENCE</b></P>
+        <P><i>My interests include reading in game lore of my favorite games.</i></P>
+        <p><em>My hobbies include playing games, watching video essays, and watching anime.</em></p>
+        <p><strong>I enjoy cooking and trying new recipes.</strong></p>
+        <p><mark>I want to learn more about web development and programming.</mark></p>
+        <p><small>Fun fact: I sometimes fly every night.</small></p>
+        <hr>
+        <a href="https://honkai-star-rail.fandom.com/wiki/Honkai:_Star_Rail_Wiki" target="_blank">HSR LORE</a>
+
+        <section id="hobbies">
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Playing games</li>
+                <li>Watching video essays</li>
+                <li>Watching anime</li>
+                <li>Cooking and trying new recipes</li>
+            </ul>
+        </section>
+
+        <section id="facts">
+            <h2>Quick Facts</h2>
+            <dl>
+                <dt>Course</dt>
+                <dd>BS Computer Science</dd>
+                <dt>Interests</dt>
+                <dd>Game lore</dd>
+                <dt>Hobbies</dt>
+                <dd>Games, video essays, anime</dd>
+                <dt>Cooking</dt>
+                <dd>Trying new recipes</dd>
+                <dt>Learning</dt>
+                <dd>Web development and programming</dd>
+            </dl>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="msg">Message</label>
+                <textarea id="msg" name="message" rows="4" placeholder="Say hi!" required></textarea>
+
+                <div class="option">
+                    <input type="checkbox" id="copy" name="copy">
+                    <label for="copy">Send me a copy of this message</label>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <footer>
+            <p><small>&copy; 2026 Paulo Miguel Tubo</small></p>
+            <a href="profile.pdf" download>Download Profile (PDF)</a>
+        </footer>
+    </div>
+</body>
+</html>
